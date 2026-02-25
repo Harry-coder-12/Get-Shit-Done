@@ -213,7 +213,7 @@ function cmdResolveModel(cwd, agentType, raw) {
   }
 
   const resolved = agentModels[profile] || agentModels['balanced'] || 'sonnet';
-  const model = resolved === 'opus' ? 'inherit' : resolved;
+  const model = resolved;
   const result = { model, profile };
   output(result, raw, model);
 }
